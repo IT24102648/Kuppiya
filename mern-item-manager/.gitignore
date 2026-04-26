@@ -1,0 +1,14 @@
+# Root .gitignore
+node_modules/
+.env
+dist/
+build/
+.DS_Store
+
+# Backend specific
+backend/node_modules/
+backend/.env
+
+# Frontend specific
+frontend/kuppi\ frontend/node_modules/
+frontend/kuppi\ frontend/dist/
